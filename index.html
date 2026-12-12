@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>고흥군 생활정보 | 병의원·약국 151곳(약국 35) · 농어촌버스 193노선 · 축제·할인 한 장에</title>
-<meta name="description" content="고흥군 병의원·약국 151곳(약국 35), 마트·편의·전통시장 187곳, 운동·체육 77곳, 공원·놀이터·키즈카페 51곳, 고흥군청에서 차로 1~3시간 아이 나들이 174곳, 12월~2월 축제·공연·전시 53건, 12월 할인 브랜드 22개(고흥 39개 지점), 고흥 농어촌버스 193개 노선 시간표·실시간 도착까지 한 페이지에.">
+<title>고흥군 생활정보 | 병의원·약국 151곳(약국 35) · 농어촌버스 193노선 · 축제·공연 53건(근교 포함) · 할인 한 장에</title>
+<meta name="description" content="고흥군 병의원·약국 151곳(약국 35), 마트·편의·전통시장 187곳, 운동·체육 77곳, 공원·놀이터·키즈카페 51곳, 고흥군청에서 차로 1~3시간 아이 나들이 174곳, 12월~2월 축제·공연·전시 53건(고흥 2건 + 근교 51건), 12월 할인 브랜드 22개(고흥 39개 지점), 고흥 농어촌버스 193개 노선 시간표·실시간 도착까지 한 페이지에.">
 <meta name="keywords" content="고흥군, 고흥, 소록도, 팔영산, 나로우주센터, 우주과학관, 분청문화박물관, 남열해수욕장, 녹동, 거금도, 고흥읍, 도양읍, 풍양면, 도덕면, 금산면, 도화면, 포두면, 봉래면, 동일면, 점암면, 영남면, 과역면, 남양면, 동강면, 대서면, 두원면, 고흥 야간병원, 고흥 소아과, 고흥 약국, 고흥 버스, 고흥 농어촌버스 시간표, 고흥 버스 시간표, 아이랑 갈만한곳, 고흥 축제, 고흥 키즈카페, 고흥 마트, 고흥 유자">
 <meta name="theme-color" content="#f5f6f2">
 <meta property="og:type" content="website">
-<meta property="og:title" content="고흥군 — 야간병원·농어촌버스·아이랑 갈만한곳·축제·할인 한눈에">
-<meta property="og:description" content="고흥 농어촌버스 노선과 실시간 도착, 야간·휴일 병원·약국·소아과, 소록도·팔영산·우주과학관 나들이, 축제·공연, 마트 할인까지 한 페이지에.">
+<meta property="og:title" content="고흥군 — 병의원·약국·농어촌버스·아이랑 갈만한곳·축제 53건(근교 포함)·할인 한눈에">
+<meta property="og:description" content="고흥 농어촌버스 노선과 실시간 도착, 야간·휴일 병원·약국·소아과, 소록도·팔영산·우주과학관 나들이, 축제·공연·전시 53건(고흥 2건 + 근교 51건 포함), 마트 할인까지 한 페이지에.">
 <meta property="og:url" content="https://seosan-info.github.io/goheung/">
 <meta property="og:site_name" content="고흥군 생활정보">
 <meta property="og:image" content="https://seosan-info.github.io/goheung/og.jpg">
@@ -21,8 +21,8 @@
 <meta property="og:locale" content="ko_KR">
 <link rel="canonical" href="https://seosan-info.github.io/goheung/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="고흥군 — 야간병원·농어촌버스·아이랑 갈만한곳·축제·할인 한눈에">
-<meta name="twitter:description" content="고흥 농어촌버스 노선과 실시간 도착, 야간·휴일 병원·약국·소아과, 소록도·팔영산·우주과학관 나들이, 축제·공연, 마트 할인까지 한 페이지에.">
+<meta name="twitter:title" content="고흥군 — 병의원·약국·농어촌버스·아이랑 갈만한곳·축제 53건(근교 포함)·할인 한눈에">
+<meta name="twitter:description" content="고흥 농어촌버스 노선과 실시간 도착, 야간·휴일 병원·약국·소아과, 소록도·팔영산·우주과학관 나들이, 축제·공연·전시 53건(고흥 2건 + 근교 51건 포함), 마트 할인까지 한 페이지에.">
 <meta name="twitter:image" content="https://seosan-info.github.io/goheung/og.jpg">
 <link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1551,7 +1551,7 @@ footer .fupd{margin:0 0 7px;font-size:11.3px;line-height:1.5;color:var(--muted2)
         </a>
         <div class="favwrap">
           <button class="favstar" id="favstar" type="button" aria-pressed="false" aria-label="즐겨찾기 보기"><span class="fs-ic" aria-hidden="true">☆</span><span class="fs-n" id="favstarn">0</span></button>
-          <span class="hupd">최종 업데이트 2026.12.12</span>
+          <span class="hupd">최종 업데이트 2026.12.13</span>
         </div>
       </div>
     </div>
@@ -2140,6 +2140,7 @@ function evMatch(e, m){
   return true;
 }
 const EV_SUBS = ['축제·행사', '공연', '전시'];
+const EV_LOCAL = 2, EV_NEAR = 51;   /* 고흥 2건 + 근교 51건(2026-12-13) */
 function evSubMatch(e, t){ return t === 'all' || e.tlabel === t; }
 /* 소분류 칩 숫자 — 지금 고른 달(state.evm) 기준 */
 function evSubCount(t){ return EVENTS.filter(e => evSubMatch(e, t) && evMatch(e, state.evm)).length; }
@@ -2458,13 +2459,15 @@ function renderEvents(){
   });
 
   const where = [state.evm === 'all' ? '' : ymFull(state.evm), state.evt === 'all' ? '' : state.evt].filter(Boolean).join(' · ');
-  el.count.innerHTML = `${where ? `<span class="where">${where}</span> ` : ''}<b>${shownN}</b>건${q ? '이 검색되었습니다' : '을 정리했습니다'}`;
+  el.count.innerHTML = `${where ? `<span class="where">${where}</span> ` : ''}<b>${shownN}</b>건${q ? '이 검색되었습니다' : '을 정리했습니다'}`
+    + ' <span class="where">(고흥 ' + EV_LOCAL + '건 · 근교 포함)</span>';
 
   if (!parts.length){
     el.list.innerHTML = `<div class="empty">${svg('none')}<p>조건에 맞는 축제·공연이 없습니다. 다른 달을 골라 보세요.</p></div>`;
     return;
   }
-  el.list.innerHTML = parts.join('');
+  el.list.innerHTML = `<p class="nstop-guide">고흥군에서 열리는 ${EV_LOCAL}건과, 고흥군청에서 차로 2시간 안쪽 근교 지역 ${EV_NEAR}건을 함께 정리했습니다(근교 포함).</p>`
+    + parts.join('');
 }
 
 /* ── 🎁 내주변 할인·이벤트 ─────────────────────────── */
@@ -3298,9 +3301,10 @@ function cityRouteList(){
 }
 function cityRouteCard(r){
   const via = r.dest || r.via || '';
+  /* TAGO에 시각이 없는 노선(136·507·508·640·641)은 빈 카드 대신 대체 문구를 남긴다 */
   const fl = (r.first || r.last)
-    ? `<div class="badges"><span class="badge">첫차 ${r.first || '—'}</span><span class="badge">막차 ${r.last || '—'}</span></div>`
-    : '';
+    ? `<div class="badges"><span class="badge">첫차 ${r.first || '정보 없음'}</span><span class="badge">막차 ${r.last || '정보 없음'}</span></div>`
+    : `<div class="badges"><span class="badge">첫차 정보 없음</span><span class="badge">막차 정보 없음</span></div>`;
   return `<article class="card" data-cat="busroute" data-g="city" style="--c:#2f6b8f;--tint:#e8f1f6">
     <div class="card-top">
       <span class="ico">${svg('bus')}</span>
