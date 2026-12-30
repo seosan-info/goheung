@@ -1,6 +1,6 @@
 # goheung
 
-고흥군 생활정보 — https://seosan-info.github.io/goheung/
+고흥군 생활정보 — https://today-local.com/goheung/
 
 - 병의원·약국 / 마트·편의 / 운동·체육 / 놀이터·키즈 / 아이 나들이 / 축제·공연 / 내주변할인 / 버스노선표 / 오늘특가
 - 병의원·약국: 카카오맵 공개 자료 + 진료과목·영업시간 표기 교차확인 (151곳)
